@@ -1,0 +1,22 @@
+{
+  "name": "build-swaggerui",
+  "version": "1.0.0",
+  "description": "Generates a standalone HTML page with SwaggerUI from an OpenAPI yaml or json",
+  "type": "commonjs",
+  "main": "build-swaggerui.cjs",
+  "bin": {
+    "build-swaggerui": "./build-swaggerui.cjs"
+  },
+  "keywords": [
+    "swagger",
+    "openapi"
+  ],
+  "author": "FelisDiligens",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "html-minifier": "^4.0.0",
+    "sync-fetch": "^0.5.2",
+    "yaml": "^2.8.2"
+  }
+}
